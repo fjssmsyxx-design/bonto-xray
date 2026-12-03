@@ -1,0 +1,1 @@
+{"description":"Bonto 部署配方（未实测）：Node.js 自启动前置层（$PORT，默认 3000）+ 建置期下載 Xray，VLESS+WS+TLS","engines":{"node":">=22 <27"},"main":"server.js","name":"bonto-xray","private":true,"scripts":{"build":"node download-xray.js","start":"node server.js"},"version":"1.0.0"}
